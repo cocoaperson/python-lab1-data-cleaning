@@ -17,3 +17,5 @@ plots/
 .jupyter/
 *.docx
 *.pdf
+
+models/
