@@ -1,3 +1,15 @@
+# ЛР3 — статистика, временные ряды и модели
+
+Продолжение ЛР1 и ЛР2 в ветке `lab3-statistics-models`.
+
+- [Порядок запуска и результаты](README_LR3.md)
+- [Статистика](notebooks/04_stats.ipynb) · [Ряд](notebooks/05_series.ipynb) · [Признаки](notebooks/06_features.ipynb) · [Кластеры](notebooks/07_clusters.ipynb) · [Модели](notebooks/08_models.ipynb)
+- [Словарь признаков](FEATURES.md) · [План до расчётов](docs/lr3_preregistered.md) · [Уточнения](docs/lr3_deviations.md)
+
+Данные, сериализованные модели и персональный отчёт Word остаются локальными. История предыдущих работ сохранена.
+
+---
+
 # ЛР2 — разведочный анализ данных
 
 Продолжение ЛР1: [выполненный блокнот](notebooks/03_eda.ipynb), [запуск и методика](README_LR2.md), [модуль](src/eda.py).

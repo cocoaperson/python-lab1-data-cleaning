@@ -1,0 +1,121 @@
+{
+  "rebuild_commands": [
+    "python -m src.features",
+    "python -m src.models"
+  ],
+  "artifacts_absent_before_rebuild": true,
+  "features_sha256": "db9145dcb9b321f988e88126df1b58197da571359ef1c7786ee5b466cdbb8fda",
+  "features_byte_identical": true,
+  "model_prediction_checks_per_task": 100,
+  "prediction_equal": true,
+  "clean_sha256": "05eb88e9217b146a80734a791eff8b7c88100cce5c7ffb0b1f25fdf6564ee9b3",
+  "input_matches_lr2": true,
+  "test_birds_disjoint": true,
+  "vit_rows": 20000,
+  "train_rows": 16332,
+  "test_rows": 3668,
+  "features": 31,
+  "pipeline_input_fields": [
+    "event_date",
+    "sex",
+    "dynamic_properties",
+    "sampling_effort",
+    "decimal_latitude",
+    "decimal_longitude",
+    "coordinate_uncertainty_in_meters",
+    "seconds_since_previous"
+  ],
+  "notebooks": [
+    {
+      "notebook": "04_stats",
+      "code_cells": 11,
+      "images": 3,
+      "errors": 0,
+      "fresh_kernel": true
+    },
+    {
+      "notebook": "05_series",
+      "code_cells": 10,
+      "images": 5,
+      "errors": 0,
+      "fresh_kernel": true
+    },
+    {
+      "notebook": "06_features",
+      "code_cells": 6,
+      "images": 1,
+      "errors": 0,
+      "fresh_kernel": true
+    },
+    {
+      "notebook": "07_clusters",
+      "code_cells": 9,
+      "images": 2,
+      "errors": 0,
+      "fresh_kernel": true
+    },
+    {
+      "notebook": "08_models",
+      "code_cells": 9,
+      "images": 3,
+      "errors": 0,
+      "fresh_kernel": true
+    }
+  ],
+  "excluded_target_sources": [
+    "minimum_distance_above_surface_in_meters",
+    "height_missing",
+    "height_negative",
+    "height_iqr_flag",
+    "height_mad_flag",
+    "scientific_name",
+    "vernacular_name",
+    "id",
+    "occurrence_id",
+    "organism_id",
+    "organism_name",
+    "device_info_serial"
+  ],
+  "final_notebook_audit": [
+    {
+      "name": "04_stats.ipynb",
+      "cells": 11,
+      "images": 3,
+      "sha256": "ee8489cd08e59b04380d06feafaf032115943cb94af81ea5730031c1457c8328"
+    },
+    {
+      "name": "05_series.ipynb",
+      "cells": 10,
+      "images": 5,
+      "sha256": "06623e83b3e0fff8822db39135a70416b29b32b4a7461f9bf27df052da79f32d"
+    },
+    {
+      "name": "06_features.ipynb",
+      "cells": 6,
+      "images": 1,
+      "sha256": "287fe1b27aa8e43062b8abc5027d836a215bb56d350ffa0aa0fa6e21f344bb7a"
+    },
+    {
+      "name": "07_clusters.ipynb",
+      "cells": 9,
+      "images": 2,
+      "sha256": "90d14a7dabe49ea7d6156428cbd25474017f36b983d8d88f533e79d14dacd9ca"
+    },
+    {
+      "name": "08_models.ipynb",
+      "cells": 9,
+      "images": 3,
+      "sha256": "4546d358a8d7bb9199b45c5debe59ef7549167b0c3a6fed8f0b9c65de6c86c0b"
+    }
+  ],
+  "unit_tests_passed": 3,
+  "ruff": "passed",
+  "new_modules": [
+    "stats",
+    "series",
+    "features",
+    "clusters",
+    "models",
+    "lr3_common"
+  ]
+}

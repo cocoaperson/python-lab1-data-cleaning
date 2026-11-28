@@ -1,0 +1,37 @@
+[
+  {
+    "notebook": "04_stats",
+    "code_cells": 11,
+    "images": 3,
+    "errors": 0,
+    "fresh_kernel": true
+  },
+  {
+    "notebook": "05_series",
+    "code_cells": 10,
+    "images": 5,
+    "errors": 0,
+    "fresh_kernel": true
+  },
+  {
+    "notebook": "06_features",
+    "code_cells": 6,
+    "images": 1,
+    "errors": 0,
+    "fresh_kernel": true
+  },
+  {
+    "notebook": "07_clusters",
+    "code_cells": 9,
+    "images": 2,
+    "errors": 0,
+    "fresh_kernel": true
+  },
+  {
+    "notebook": "08_models",
+    "code_cells": 9,
+    "images": 3,
+    "errors": 0,
+    "fresh_kernel": true
+  }
+]
