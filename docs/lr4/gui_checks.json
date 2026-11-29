@@ -1,0 +1,120 @@
+[
+  {
+    "scenario": "prediction",
+    "seconds": 0.121,
+    "event_ticks": 2,
+    "response": "{\n  \"prediction\": \"Larus argentatus\",\n  \"probabilities\": {\n    \"Larus argentatus\": 0.996429,\n    \"Larus fuscus\": 0.003571\n  },\n  \"model_version\": \"lr3-rf-6d2fab6b2aa7\",\n  \"notice\": \"Модель различает два вида чаек по GPS и метаданным INBO 2013–2016. Качество на других местах и периодах не проверено.\"\n}",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1140,
+        780
+      ],
+      "geometry": "1140x780+50+50",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "unknown_group",
+    "seconds": 0.121,
+    "event_ticks": 3,
+    "response": "Ошибка 404: Группа не найдена. Список доступен в /health.",
+    "buttons_restored": true
+  },
+  {
+    "scenario": "invalid_number",
+    "seconds": 0.235,
+    "event_ticks": 4,
+    "response": "Ошибка 422: Неверные поля: decimal_latitude",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1140,
+        780
+      ],
+      "geometry": "1140x780+50+50",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "no_model",
+    "seconds": 0.121,
+    "event_ticks": 2,
+    "response": "Ошибка 503: Модель не загружена; см. README, раздел Данные.",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1140,
+        780
+      ],
+      "geometry": "1140x780+50+50",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "invalid_url",
+    "seconds": 0.126,
+    "event_ticks": 2,
+    "response": "Неверный API_URL. Укажите http://127.0.0.1:8000 и перезапустите окно; см. README, раздел Запуск.",
+    "buttons_restored": true
+  },
+  {
+    "scenario": "server_offline",
+    "seconds": 2.179,
+    "event_ticks": 35,
+    "response": "Сервер http://127.0.0.1:8019 недоступен. Запустите сервис; см. README, раздел Запуск.",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1140,
+        780
+      ],
+      "geometry": "1140x780+50+50",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "slow_pending",
+    "pending": true,
+    "buttons_disabled": true,
+    "event_ticks": 11,
+    "capture": {
+      "size": [
+        1160,
+        790
+      ],
+      "geometry": "1160x790+80+60",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "slow_response",
+    "seconds": 5.222,
+    "event_ticks": 84,
+    "response": "{\n  \"status\": \"ok\",\n  \"model_loaded\": true,\n  \"rows\": 20000,\n  \"model_version\": \"lr3-rf-6d2fab6b2aa7\",\n  \"groups\": [\n    \"Larus argentatus\",\n    \"Larus fuscus\"\n  ],\n  \"issues\": [],\n  \"input_example\": {\n    \"event_date\": \"2014-06-15T12:00:00Z\",\n    \"sex\": \"female\",\n    \"dynamic_properties\": \"{\\\"device_info_serial\\\":801,\\\"catch_location\\\":\\\"Vismijn, Oostende\\\",\\\"tracking_started_at\\\":\\\"2013-05-17\\\"}\",\n    \"sampling_effort\": \"{\\\"seconds_since_last_occurrence\\\":1800}\",\n    \"decimal_latitude\": 51.23,\n    \"decimal_longitude\": 2.93,\n    \"coordinate_uncertainty_in_meters\": 20.0,\n    \"seconds_since_previous\": 1800.0\n  },\n  \"sex_options\": [\n    \"male\",\n    \"female\",\n    \"unknown\"\n  ],\n  \"scope\": \"Модель различает два вида чаек по GPS и метаданным INBO 2013–2016. Качество на других местах и периодах не проверено.\"\n}",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1160,
+        790
+      ],
+      "geometry": "1160x790+80+60",
+      "viewable": 1
+    }
+  },
+  {
+    "scenario": "prediction_final",
+    "seconds": 0.125,
+    "event_ticks": 3,
+    "response": "{\n  \"prediction\": \"Larus argentatus\",\n  \"probabilities\": {\n    \"Larus argentatus\": 0.996429,\n    \"Larus fuscus\": 0.003571\n  },\n  \"model_version\": \"lr3-rf-6d2fab6b2aa7\",\n  \"notice\": \"Модель различает два вида чаек по GPS и метаданным INBO 2013–2016. Качество на других местах и периодах не проверено.\"\n}",
+    "buttons_restored": true,
+    "capture": {
+      "size": [
+        1160,
+        790
+      ],
+      "geometry": "1160x790+80+60",
+      "viewable": 1
+    }
+  }
+]

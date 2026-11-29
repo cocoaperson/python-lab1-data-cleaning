@@ -1,0 +1,13 @@
+{
+  "kind": "local technical reproduction, not an independent student test",
+  "os": "Windows-10-10.0.19045-SP0",
+  "fresh_virtualenv": true,
+  "poetry_install": true,
+  "tests_passed": 38,
+  "window_and_prediction": true,
+  "elapsed_seconds": 77.68,
+  "elapsed_minutes": 1.29,
+  "data_route": "trusted LR3 artifacts copied after installation",
+  "port": 8013,
+  "external_student_check": "not performed"
+}

@@ -1,0 +1,15 @@
+{
+  "lab": 4,
+  "model": "unchanged LR3 classifier",
+  "pytest": {
+    "passed": 38,
+    "warnings": 1
+  },
+  "ruff": "passed",
+  "required_http_cases": 7,
+  "required_gui_failure_scenarios": 6,
+  "parity_rows": 100,
+  "peer_readme_check": "not performed; explicitly disclosed",
+  "fresh_install_and_window": true,
+  "temporary_failure_servers_stopped": true
+}

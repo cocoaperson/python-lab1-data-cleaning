@@ -1,0 +1,169 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "manual_swagger_checks": 7,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "response": {
+        "status": "ok",
+        "model_loaded": true,
+        "rows": 20000,
+        "model_version": "lr3-rf-6d2fab6b2aa7",
+        "groups": [
+          "Larus argentatus",
+          "Larus fuscus"
+        ],
+        "issues": [],
+        "input_example": {
+          "event_date": "2014-06-15T12:00:00Z",
+          "sex": "female",
+          "dynamic_properties": "{\"device_info_serial\":801,\"catch_location\":\"Vismijn, Oostende\",\"tracking_started_at\":\"2013-05-17\"}",
+          "sampling_effort": "{\"seconds_since_last_occurrence\":1800}",
+          "decimal_latitude": 51.23,
+          "decimal_longitude": 2.93,
+          "coordinate_uncertainty_in_meters": 20.0,
+          "seconds_since_previous": 1800.0
+        },
+        "sex_options": [
+          "male",
+          "female",
+          "unknown"
+        ],
+        "scope": "Модель различает два вида чаек по GPS и метаданным INBO 2013–2016. Качество на других местах и периодах не проверено."
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/groups/Larus%20argentatus/stats",
+      "status": 200,
+      "response": {
+        "group": "Larus argentatus",
+        "count": 13001,
+        "target": "minimum_distance_above_surface_in_meters",
+        "unit": "м",
+        "median": 5.0,
+        "mean": 15.05538,
+        "missing_share": 0.0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/groups/unknown/stats",
+      "status": 404,
+      "response": {
+        "detail": "Группа не найдена. Список доступен в /health."
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/features/top?limit=5",
+      "status": 200,
+      "response": [
+        {
+          "feature": "text_has_oostende",
+          "importance": 0.14095545706798457,
+          "std": 0.0033852047935489372
+        },
+        {
+          "feature": "text_has_zeebrugge",
+          "importance": 0.09550114378724903,
+          "std": 0.0028903250857872003
+        },
+        {
+          "feature": "deployment_month",
+          "importance": 0.015366880319640997,
+          "std": 0.0008804382477694395
+        },
+        {
+          "feature": "decimal_latitude",
+          "importance": 0.00911979148529447,
+          "std": 0.002332392131313715
+        },
+        {
+          "feature": "location_count",
+          "importance": 0.008025644541533539,
+          "std": 0.0007830824308353399
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/predict",
+      "status": 200,
+      "response": {
+        "prediction": "Larus argentatus",
+        "probabilities": {
+          "Larus argentatus": 0.996429,
+          "Larus fuscus": 0.003571
+        },
+        "model_version": "lr3-rf-6d2fab6b2aa7",
+        "notice": "Модель различает два вида чаек по GPS и метаданным INBO 2013–2016. Качество на других местах и периодах не проверено."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/predict",
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "greater_than_equal",
+            "loc": [
+              "body",
+              "coordinate_uncertainty_in_meters"
+            ],
+            "msg": "Input should be greater than or equal to 0",
+            "input": -1,
+            "ctx": {
+              "ge": 0.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/predict",
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "extra_forbidden",
+            "loc": [
+              "body",
+              "extra"
+            ],
+            "msg": "Extra inputs are not permitted",
+            "input": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parity": {
+    "held_out_rows": 100,
+    "classes_equal": true,
+    "max_probability_error": 4.933406154705722e-07,
+    "rounding_decimals": 6
+  },
+  "artifacts": {
+    "data/processed/clean.parquet": {
+      "sha256": "05eb88e9217b146a80734a791eff8b7c88100cce5c7ffb0b1f25fdf6564ee9b3",
+      "same_as_lr3": true
+    },
+    "data/processed/features.parquet": {
+      "sha256": "db9145dcb9b321f988e88126df1b58197da571359ef1c7786ee5b466cdbb8fda",
+      "same_as_lr3": true
+    },
+    "models/classifier.joblib": {
+      "sha256": "6d2fab6b2aa70e52d9e190e418442c4477c72bf86393649e67a023f0c198e0d9",
+      "same_as_lr3": true
+    },
+    "models/importance.json": {
+      "sha256": "a1bbafd1b135fdfb46ce6ea369d1f4057a7995118a7a834fb51ccede437d5de7",
+      "same_as_lr3": true
+    }
+  }
+}
